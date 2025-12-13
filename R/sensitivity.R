@@ -39,7 +39,7 @@
 #' @importFrom dplyr bind_rows
 #' @importFrom foreach %dopar%
 #'
-#' @examples
+#' @examplesIf identical(tolower(Sys.getenv("NOT_CRAN")), "true")
 #' columns <- c("fruit", "veg", "tobacco")
 #' data <- data.frame(
 #'  list(

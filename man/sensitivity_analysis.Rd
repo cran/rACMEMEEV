@@ -55,6 +55,7 @@ much more difficult to debug should errors arise. All this to
 say is: buyer beware.
 }
 \examples{
+\dontshow{if (identical(tolower(Sys.getenv("NOT_CRAN")), "true")) (if (getRversion() >= "3.4") withAutoprint else force)(\{ # examplesIf}
 columns <- c("fruit", "veg", "tobacco")
 data <- data.frame(
  list(
@@ -75,4 +76,5 @@ output_jags <- sensitivity_analysis(
   "BMI ~ fruit + veg + tobacco",
   columns
 )
+\dontshow{\}) # examplesIf}
 }
